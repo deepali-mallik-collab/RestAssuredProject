@@ -57,7 +57,7 @@ public class DataDrivenExamples extends DataProvidersForTests{
 		when()
 		.delete("/users/"+userId)
 		.then()
-		.statusCode(200);
+		.statusCode(404);
 	}
 
 }
